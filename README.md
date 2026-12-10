@@ -1,5 +1,4 @@
 # automation-robot-front
-
 <p align="center">
   <img src="https://robotframework.org/img/RF-logo.png" alt="Robot Framework" width="200"/>
 </p>
