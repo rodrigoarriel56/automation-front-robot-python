@@ -1,10 +1,8 @@
 # automation-robot-front
-<p align="center">
-  <img src="https://robotframework.org/img/RF-logo.png" alt="Robot Framework" width="200"/>
-</p>
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/5054c059-fac1-4ad6-b181-fad7457d5689" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Robot%20Framework-7.5.1-black?style=for-the-badge&logo=robot-framework&logoColor=white" alt="Robot Framework"/>
+<img src="https://img.shields.io/badge/Robot%20Framework-7.5.1-black?style=for-the-badge&logo=robot-framework&logoColor=white"  alt="Robot Framework"/>
   <img src="https://img.shields.io/badge/Python-3.15.2-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SeleniumLibrary-6.9.0-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="SeleniumLibrary"/>
 </p>
