@@ -1,6 +1,16 @@
 # automation-robot-front
-  Automação de testes de front-end para plataforma web com o framework Robot com Python
 
+<p align="center">
+  <img src="https://robotframework.org/img/RF-logo.png" alt="Robot Framework" width="200"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Robot%20Framework-7.5.1-black?style=for-the-badge&logo=robot-framework&logoColor=white" alt="Robot Framework"/>
+  <img src="https://img.shields.io/badge/Python-3.15.2-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SeleniumLibrary-6.9.0-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="SeleniumLibrary"/>
+</p>
+
+Automação de testes de front-end com framework Robot para plataforma web
 ##
 
 # INTRODUÇÃO
@@ -48,7 +58,7 @@
 # COMANDO DE EXECUÇÃO DE TODOS OS TESTES
   O comando de execução é:
   ```
-  robot -d ./log tests
+  robot --outputdir results tests_steps/
   ```
 ##
 
@@ -58,14 +68,14 @@
 
   O comando de execução é:
   ```
-  robot -t //continuar com a criação deste comando
+  robot --outputdir results -t "Nome do Test Case" tests_steps/home.robot
   ```
 ##  
 
 # COMANDO DE EXECUÇÃO DE TESTES NO BROWSER CHROME
   O comando de execução é:
   ```
-  robot --variable BROWSER:Chrome tests
+  python -m robot --outputdir results --variable BROWSER:Chrome tests_steps/
   ```
 ##
 
