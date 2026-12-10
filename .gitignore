@@ -14,3 +14,4 @@ output.xml
 
 # Diretorio que não deve ser comitado
 ./log
+./evidencias
